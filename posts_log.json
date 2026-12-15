@@ -303,6 +303,14 @@
       "source": "دیجیاتو",
       "link": "https://digiato.com/artificial-intelligence/finland-president-ai-catastrophe-six-months",
       "digested": false
+    },
+    {
+      "ts": "2026-12-15T11:48:19.490712+00:00",
+      "title": "موفقیت هوش مصنوعی GPT-6.3 Astra در عیب یابی صوتی خودروها",
+      "body": "مدل هوش مصنوعی GPT-6.3 Astra شرکت OpenAI در آزمایشی عملی موفق شد ایراد فنی ۵ خودرو از ۶ خودروی معیوب را تنها با شنیدن صدای موتور تشخیص دهد. این مدل که در ۱۱ دسامبر ۲۰۲۶ معرفی شد، قادر به پردازش مستقیم فرکانس و شدت صداست و علاوه بر عیب یابی، نمونه سه بعدی قطعه معیوب را نیز تولید می کند.",
+      "source": "دیجیاتو",
+      "link": "https://digiato.com/car-news/chatgpt-diagnoses-car-problems-by-sound-and-builds-interactive-3d-models",
+      "digested": false
     }
   ],
   "last_digest": "2026-12-14T17:49:09.238746+00:00"
